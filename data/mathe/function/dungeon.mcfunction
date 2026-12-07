@@ -63,4 +63,7 @@ setblock ~8 ~-10 ~8 stone_pressure_plate
 setblock ~8 ~-12 ~8 stone_button[face=ceiling]
 
 
-setblock ~ ~-10 ~ redstone_torch
+setblock ~ ~-10 ~ torch
+
+setblock ~-1 ~-1 ~-1 command_block{Command:"teleport @n ~1 ~-13.5 ~1"}
+setblock ~-1 ~ ~-1 stone_pressure_plate
